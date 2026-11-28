@@ -8,7 +8,7 @@
 | Entregable oficial | `docs/BACKLOG.md` §3 y tablero (este archivo es el borrador de trabajo) |
 | Fecha | 2026-11-23 |
 
-> **Sprints comprimidos.** El equipo decidió terminar el trabajo entre el 22 y el 24 de noviembre de 2026 por la fecha de entrega del deber. Las fechas de abajo reflejan eso.
+> **Fechas reales según Git.** Las ventanas de commits asociadas a cada incremento/tag se solapan porque hubo trabajo en paralelo. Las fechas de planning y retrospectiva no se pueden inferir del historial de Git.
 
 ---
 
@@ -16,10 +16,10 @@
 
 | Sprint | Fechas | Tag al cierre |
 |---|---|---|
-| S1 | 22/11 – 23/11 | `diseno-v0.1.0` |
-| S2 | 23/11 – 24/11 | `diseno-v0.2.0` |
-| S3 | 24/11 | `diseno-v0.3.0` |
-| S4 | 24/11 | `diseno-v1.0.0` |
+| S1 | 23/11 – 23/11 | `diseno-v0.1.0` |
+| S2 | 23/11 – 27/11 | `diseno-v0.2.0` |
+| S3 | 27/11 – 27/11 | `diseno-v0.3.0` |
+| S4 | 24/11 – 28/11 | `diseno-v1.0.0` |
 
 ## 2. Objetivo e incremento de cada sprint (CA4)
 
@@ -34,10 +34,10 @@
 
 | Ceremonia | S1 | S2 | S3 | S4 |
 |---|---|---|---|---|
-| Planning (día 1, 60 min) | 22/11 | 23/11 | 24/11 | 24/11 |
-| Sincronización (asíncrona, en el canal del equipo) | durante el sprint | varias veces al día | varias veces al día | varias veces al día |
-| Review (último día, 45 min) | 23/11 | 24/11 | 24/11 | 24/11 |
-| Retrospectiva (después de la review, 30 min) | 23/11 | 24/11 | 24/11 | 24/11 |
+| Planning (día 1, 60 min) | No consta en Git | No consta en Git | No consta en Git | No consta en Git |
+| Sincronización (asíncrona, en el canal del equipo) | No consta en Git | No consta en Git | No consta en Git | No consta en Git |
+| Review (fecha del tag de cierre) | 23/11 | 27/11 | 27/11 | 28/11 |
+| Retrospectiva (después de la review, 30 min) | No consta en Git | No consta en Git | No consta en Git | No consta en Git |
 
 ## 4. Capacidad declarada por integrante (CA2)
 

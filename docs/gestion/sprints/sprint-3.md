@@ -1,6 +1,7 @@
 # Registro del Sprint 3
 
-**Fechas:** 27/11/2026
+**Fecha de cierre:** 27/11/2026
+**Ventana de commits:** 27/11/2026 – 27/11/2026
 **Tag de cierre:** `diseno-v0.3.0`
 
 ## 1. Planning
