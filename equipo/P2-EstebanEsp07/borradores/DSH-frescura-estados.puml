@@ -1,0 +1,22 @@
+@startsalt
+' DSH-frescura-estados · v1.1.0 · 2026-11-24 · P2 · HU-32
+{
+  {+
+    <b>Indicador de frescura por vista (ARQUITECTURA_BASE §8.2) — se muestra en cada VL</b>
+  }
+  {#
+    <b>Estado</b> | <b>Condición</b> | <b>Qué ve el usuario</b> | <b>Acciones</b>
+    <color:#1a7f37>● En vivo</color> | Retraso ≤ objetivo de la vista | Indicador verde · «Actualizado hace X s» | Disponibles
+    <color:#b26a00>● Con retraso</color> | Retraso > objetivo y ≤ 60 s | Indicador ámbar y hora del último dato | Disponibles
+    <color:#c62828>● Desactualizada</color> | Retraso > 60 s o conexión perdida | Banner rojo «Los datos pueden no estar al día» | Disponibles: se validan en el dueño (PRI-07)
+  }
+  {+
+    <b>Ejemplo de vista en cada estado</b>
+    {#
+      <b>VL-01 KPIs operativos</b> · <color:#1a7f37>● En vivo</color> · hace 2 s | <b>VL-05 Planta externa</b> · <color:#b26a00>● Con retraso</color> · hace 18 s (último dato 10:41:52) | <b>VL-03 Flujo de pedidos</b> · <color:#c62828>● Desactualizada</color> · hace 74 s
+      12.840 unidades disponibles | Muelle 1 · Ocupado | <color:#c62828><b>Los datos pueden no estar al día</b></color>
+    }
+  }
+  {+ <i>DSH-frescura-estados · v1.1.0 · 2026-11-24 · P2 · HU-32</i> }
+}
+@endsalt
