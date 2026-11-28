@@ -1,6 +1,6 @@
 # Registro de Cambios (CHANGELOG)
 
-## diseno-v1.0.0 · 2026-11-27 · Sprint 4 (Versión Final)
+## diseno-v1.0.0 · 2026-11-28 · Sprint 4 (Versión Final)
 
 **HU incluidas:** HU-34 a HU-42
 
@@ -43,7 +43,7 @@
 
 ---
 
-## diseno-v0.2.0 · Sprint 2
+## diseno-v0.2.0 · 2026-11-27 · Sprint 2
 
 **HU incluidas:** HU-11, HU-13, HU-14, HU-16, HU-17, HU-22
 
@@ -77,6 +77,6 @@
 | CONTRIBUTING.md | 1.0.1 | DoR, DoD y checklist ampliada | HU-09 |
 | docs/VERSIONAMIENTO.md | 1.0.0 | Política de versionamiento | HU-09 |
 | equipo/P5-JessPCL/HU-08-riesgos.md | 1.0.0 | Documentación de riesgos | HU-08 |
-| equipo/P3-RichJ-100/HU-10-acta-sprint-1.md | 1.0.0 | Acta del Sprint 1 | HU-10 |
+| docs/gestion/sprints/sprint-1.md | 1.0.0 | Acta del Sprint 1 | HU-10 |
 
 **ADR aceptados:** ninguno

@@ -2,10 +2,10 @@
 
 | Campo | Valor |
 |---|---|
-| Documento | `equipo/P3-RichJ-100/HU-10-acta-sprint-1.md` |
+| Documento | `docs/gestion/sprints/sprint-1.md` |
 | Historia | HU-10 · Registro del Sprint 1 |
 | Responsable · Revisor | P3 · P2 |
-| Fecha | 2026-11-23 |
+| Fecha de cierre | 2026-11-23 |
 | Tag de cierre | `diseno-v0.1.0` |
 
 ## 1. Planning
@@ -14,7 +14,7 @@
 - **Incremento esperado:** Product backlog priorizado, tablero configurado, riesgos iniciales y aprobación del contrato de arquitectura v1.0.0.
 
 ## 2. Seguimiento y Bloqueos
-- **Avances:** El equipo logró comprimir los tiempos y adaptar el cronograma original de 2 semanas a un formato intensivo (22 al 24 de noviembre).
+- **Avances:** El historial de commits asociado al Sprint 1 y el tag `diseno-v0.1.0` registran el cierre el 23 de noviembre de 2026.
 - **Bloqueos resueltos:** Se aclaró el flujo de ramas y la creación de PRs con la convención `feat/HU-nn-...`.
 
 ## 3. Review (Revisión)

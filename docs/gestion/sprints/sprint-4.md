@@ -1,6 +1,7 @@
 # Registro del Sprint 4
 
-**Fecha:** 27/11/2026
+**Fecha de cierre:** 28/11/2026
+**Ventana de commits:** 24/11/2026 – 28/11/2026
 **Tag de cierre:** `diseno-v1.0.0`
 
 ## 1. Planning
